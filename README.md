@@ -1,177 +1,132 @@
  <div align="center">
 
-# Hi, I'm Padma Ganesh 👋
+# Padma Ganesh
 
-### Full Stack Developer · Cloud Engineering · Software Engineering
+**Full Stack Developer &nbsp;·&nbsp; Cloud & Software Engineering**
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=2500&pause=1000&color=2E9EF7&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;Cloud+Engineering;Hackathon+Finalist;Building+Scalable+Applications;Always+Learning+New+Technologies" alt="Typing SVG" />
+I build end-to-end web applications, from database design to deployment,<br>
+and I'm expanding into cloud infrastructure and scalable system design.
 
-<br>
-
-<a href="https://www.linkedin.com/in/padma-ganesh-p/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:ganeshpadma730@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/Padmaganesh14">
-  <img src="https://img.shields.io/github/followers/Padmaganesh14?style=for-the-badge&logo=github&label=Followers&color=181717"/>
-</a>
-
-<img src="https://komarev.com/ghpvc/?username=Padmaganesh14&style=for-the-badge&color=blue" alt="Profile views"/>
+<a href="https://www.linkedin.com/in/padma-ganesh-p/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:ganeshpadma730@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
-<br>
+## About
 
-## About Me
-
-I'm a Full Stack Developer with a growing focus on **Cloud Engineering**, currently pursuing a B.Tech in Computer Science Engineering. I enjoy building end-to-end applications — from database design to deployment — and I'm actively expanding into cloud infrastructure and scalable system design.
-
-```yaml
-Name:        Padma Ganesh
-Role:        Full Stack Developer
-Education:   B.Tech, Computer Science Engineering
-College:     B.S. Abdur Rahman Crescent Institute
-CGPA:        8.76
-
-Focus Areas:
-  - Full Stack Development
-  - Cloud Engineering
-  - Software Engineering
-  - AI Applications
-
-Currently Learning:
-  - Advanced MERN Stack
-  - System Design
-  - Cloud Technologies (AWS / Azure / GCP)
-  - Data Structures & Algorithms
-```
-
-<br>
+- **Education** — B.Tech in Computer Science Engineering, B.S. Abdur Rahman Crescent Institute of Science and Technology · CGPA 8.76
+- **Focus** — Full stack development, cloud engineering and AI-powered applications
+- **Currently learning** — System design, AWS / Azure / GCP, advanced MERN patterns, data structures & algorithms
+- **Recognition** — Finalist, Saveetha 24-Hour Hackathon (top 60 teams out of 4,000+ participants)
+- **Open to** — Software Engineering and Cloud Engineering internships in 2026, and open-source collaboration
 
 ## Tech Stack
 
-<div align="center">
-
-**Languages**
-<br>
-<img src="https://skillicons.dev/icons?i=java,python,javascript,cpp,rust" />
-
-**Frontend & Backend**
-<br>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css,tailwind" />
-
-**Database**
-<br>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" />
-
-**Tools & Platforms**
-<br>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,docker,aws" />
-
-</div>
-
-<br>
-
-## Achievements
-
-| | |
-|---|---|
-| 🏅 | **Saveetha 24-Hour Hackathon Finalist** |
-| 🚀 | Top 60 teams among 4,000+ participants |
-| 💻 | Active Full Stack Developer |
-| 📚 | Consistently improving DSA & problem-solving skills |
-
-<br>
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=java,py,js,ts,cpp,rust" alt="Java, Python, JavaScript, TypeScript, C++, Rust"/></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,html,css,tailwind" alt="React, HTML, CSS, Tailwind CSS"/></td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express"/></td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" alt="MongoDB, MySQL, PostgreSQL"/></td>
+  </tr>
+  <tr>
+    <td><b>Cloud & DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,docker,vercel" alt="AWS, Docker, Vercel"/></td>
+  </tr>
+  <tr>
+    <td><b>Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code"/></td>
+  </tr>
+</table>
 
 ## Featured Projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🔐 Verifixa — KYC Verification Platform
-Digital identity verification platform with secure user onboarding and a streamlined verification workflow. Built as a hackathon finalist project.
+### Verifixa
+**KYC verification platform**
 
-</td>
-<td width="50%">
+Digital identity verification with secure user onboarding and a streamlined verification workflow. Hackathon finalist project.
 
-### 🌱 AI-Based Plant Health Detection
-AI-powered disease detection and plant identification tool. Built with React, TypeScript, and Tailwind CSS; deployed on Vercel.
+<!-- Add the repo link here, e.g. [Code](https://github.com/Padmaganesh14/REPO-NAME) -->
 
 </td>
-</tr>
-<tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🏥 Patient Medical Records Management
-A MERN stack application for digital healthcare records with structured patient data management.
+### Plant Health Detection
+**AI-powered plant diagnosis**
 
-</td>
-<td width="50%">
+Identifies plants and detects plant diseases using AI.
 
-### ♻️ Smart Waste Management System
-Waste tracking dashboard with analytics and operational data visualization for monitoring waste collection.
+`React` `TypeScript` `Tailwind CSS` `Vercel`
+
+<!-- Add the repo / live link here -->
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 📋 Grievance Portal
-A web platform for submitting and tracking grievances, streamlining issue reporting and resolution.
-🔗 [Live Demo](https://grievancepilot.vercel.app/)
+### Patient Records Manager
+**Digital healthcare records**
+
+MERN stack application for managing structured patient medical records.
+
+`MongoDB` `Express` `React` `Node.js`
+
+<!-- Add the repo link here -->
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
+
+### Smart Waste Management
+**Collection monitoring dashboard**
+
+Tracks waste collection, with analytics and visualisation of operational data.
+
+<!-- Add the repo link here -->
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### Grievance Portal
+**Issue reporting and tracking**
+
+Web platform for submitting and tracking grievances, streamlining how issues are reported and resolved. &nbsp;→&nbsp; **[Live demo](https://grievancepilot.vercel.app/)**
 
 </td>
 </tr>
 </table>
 
-<br>
-
-## GitHub Analytics
+## GitHub Activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Padmaganesh14&show_icons=true&hide_border=true&theme=tokyonight"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Padmaganesh14&layout=compact&hide_border=true&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Padmaganesh14&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Padmaganesh14&layout=compact&langs_count=6&hide_border=true&theme=tokyonight" alt="Top languages"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Padmaganesh14&theme=tokyonight&hide_border=true" width="70%"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Padmaganesh14&theme=tokyo-night&hide_border=true" width="90%"/>
+<img src="https://streak-stats.demolab.com/?user=Padmaganesh14&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
 </div>
 
-<br>
-
-## 2026 Goals
-
-- 🎯 Secure a Software Engineering / Cloud Engineering internship
-- 🏗️ Build production-ready, scalable applications
-- 🌍 Contribute to open source
-- ☁️ Deepen expertise in Cloud & DevOps
-- 🧠 Strengthen system design skills
-
-<br>
-
-## Connect With Me
-
-<p align="center">
-<a href="https://www.linkedin.com/in/padma-ganesh-p/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-<a href="mailto:ganeshpadma730@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
-</a>
-</p>
+---
 
 <div align="center">
 
-*Learn · Build · Improve · Repeat*
-
-⭐ If you like my projects, consider starring them!
+Open to internships and collaborations. Reach me at **ganeshpadma730@gmail.com** or on **[LinkedIn](https://www.linkedin.com/in/padma-ganesh-p/)**.
 
 </div>
