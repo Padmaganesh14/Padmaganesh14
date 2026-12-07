@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="Learn, build, improve, repeat">
+<defs>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#818CF8"/><stop offset=".5" stop-color="#C084FC"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+  <linearGradient id="w1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6366F1"/><stop offset=".5" stop-color="#A855F7"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+</defs>
+<style>
+  .sans{font-family:Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-1200px)}}
+  .w1{animation:slide 14s linear infinite}
+  .w2{animation:slide 22s linear infinite reverse}
+</style>
+<text x="600.0" y="58" text-anchor="middle" class="sans" font-size="32" font-weight="700" fill="url(#accent)" letter-spacing="-.5">Learn · Build · Improve · Repeat</text>
+<text x="600.0" y="92" text-anchor="middle" class="sans" font-size="16" fill="#8B949E">Thanks for stopping by ✦</text>
+<g opacity=".35"><path class="w2" d="M0,210V166Q150,186 300,166T600,166 T900,166 T1200,166 T1500,166 T1800,166 T2100,166 T2400,166V210Z" fill="url(#w1)"/></g>
+<g opacity=".75"><path class="w1" d="M0,210V178Q150,154 300,178T600,178 T900,178 T1200,178 T1500,178 T1800,178 T2100,178 T2400,178V210Z" fill="url(#w1)"/></g>
+</svg>

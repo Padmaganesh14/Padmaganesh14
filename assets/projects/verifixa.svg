@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" width="600" height="260" role="img" aria-label="Verifixa: Digital identity verification platform with secure user onboarding and a streamlined verification workflow.">
+<defs>
+  <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#A855F7" stop-opacity=".75"/><stop offset=".55" stop-color="#A855F7" stop-opacity=".12"/><stop offset="1" stop-color="#6366F1" stop-opacity=".35"/>
+  </linearGradient>
+  <radialGradient id="gl"><stop offset="0" stop-color="#A855F7" stop-opacity=".22"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ic" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D8B4FE"/><stop offset="1" stop-color="#A855F7"/></linearGradient>
+  <clipPath id="cl"><rect width="600" height="260" rx="22"/></clipPath>
+</defs>
+<style>
+  .sans{font-family:Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g>
+  <g clip-path="url(#cl)">
+    <rect width="600" height="260" fill="#0E1322"/>
+    <circle cx="550" cy="10" r="230" fill="url(#gl)"/>
+  </g>
+  <rect x=".75" y=".75" width="598.5" height="258.5" rx="21.25" fill="none" stroke="url(#bd)" stroke-width="1.5"/>
+  <rect x="32" y="32" width="56" height="56" rx="16" fill="url(#ic)"/>
+  <g fill="none" stroke="#0B0F1A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M60 45l12 5v9c0 8-5.5 13.5-12 16-6.5-2.5-12-8-12-16v-9z"/><path d="M54.5 60l4 4 7.5-8"/></g>
+  <text x="108" y="62" class="sans" font-size="26" font-weight="700" fill="#F1F5F9" letter-spacing="-.3">Verifixa</text>
+  <text x="108" y="85" class="sans" font-size="12.5" font-weight="600" fill="#D8B4FE" letter-spacing="1.6" opacity=".9">KYC VERIFICATION PLATFORM</text>
+  <rect x="473.5" y="34" width="94.5" height="28" rx="14" fill="#A855F7" fill-opacity=".14" stroke="#A855F7" stroke-opacity=".5"/><text x="520.7" y="52.5" text-anchor="middle" class="sans" font-size="12" font-weight="700" letter-spacing="1.2" fill="#D8B4FE">FINALIST</text>
+  <text x="32" y="136" class="sans" font-size="17" fill="#9CA3AF">Digital identity verification platform with secure user</text><text x="32" y="161" class="sans" font-size="17" fill="#9CA3AF">onboarding and a streamlined verification workflow.</text>
+  <rect x="32.0" y="204" width="58.3" height="30" rx="15.0" fill="#A855F7" fill-opacity=".12" stroke="#A855F7" stroke-opacity=".38"/><text x="61.2" y="223.9" text-anchor="middle" class="sans" font-size="13.5" font-weight="500" fill="#D8B4FE">KYC</text><rect x="100.3" y="204" width="160.7" height="30" rx="15.0" fill="#A855F7" fill-opacity=".12" stroke="#A855F7" stroke-opacity=".38"/><text x="180.7" y="223.9" text-anchor="middle" class="sans" font-size="13.5" font-weight="500" fill="#D8B4FE">Secure onboarding</text><rect x="271.0" y="204" width="163.0" height="30" rx="15.0" fill="#A855F7" fill-opacity=".12" stroke="#A855F7" stroke-opacity=".38"/><text x="352.5" y="223.9" text-anchor="middle" class="sans" font-size="13.5" font-weight="500" fill="#D8B4FE">Identity verification</text>
+</g>
+</svg>

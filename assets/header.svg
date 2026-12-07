@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Padma Ganesh, Full Stack Developer and Cloud Engineering">
+<defs>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#818CF8"/><stop offset=".5" stop-color="#C084FC"/><stop offset="1" stop-color="#22D3EE"/>
+  </linearGradient>
+  <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#6366F1" stop-opacity=".7"/>
+    <stop offset=".5" stop-color="#A855F7" stop-opacity=".18"/>
+    <stop offset="1" stop-color="#22D3EE" stop-opacity=".6"/>
+  </linearGradient>
+
+  <radialGradient id="o1"><stop offset="0" stop-color="#6366F1" stop-opacity=".55"/><stop offset="1" stop-color="#6366F1" stop-opacity="0"/></radialGradient>
+  <radialGradient id="o2"><stop offset="0" stop-color="#22D3EE" stop-opacity=".32"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+  <radialGradient id="o3"><stop offset="0" stop-color="#A855F7" stop-opacity=".42"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern>
+  <radialGradient id="fade" cx=".3" cy=".35" r=".8"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="gm"><rect width="1200" height="420" fill="url(#fade)"/></mask>
+  <clipPath id="frame"><rect width="1200" height="420" rx="24"/></clipPath>
+  <clipPath id="winclip"><rect x="700" y="62" width="430" height="296" rx="14"/></clipPath>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<style>
+  .sans{font-family:Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+  .a{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.6);opacity:0}}
+  .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-out infinite}
+  .mono{font-family:'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace}
+  @keyframes drift{to{transform:translate(46px,26px)}}
+  .o1{animation:drift 9s ease-in-out infinite alternate}
+  .o2{animation:drift 12s ease-in-out infinite alternate-reverse}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  .win{animation:float 6s ease-in-out infinite}
+  @keyframes blink{50%{opacity:0}}
+  .cursor{animation:blink 1s steps(1) infinite}
+</style>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="420" fill="#0B0F1A"/>
+  <circle class="o1" cx="170" cy="30" r="360" fill="url(#o1)"/>
+  <circle class="o2" cx="1090" cy="410" r="380" fill="url(#o2)"/>
+  <circle class="o1" cx="660" cy="-60" r="280" fill="url(#o3)"/>
+  <rect width="1200" height="420" fill="url(#grid)" mask="url(#gm)"/>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="418.5" rx="23.5" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+
+<g class="a" style="animation-delay:.05s">
+  <rect x="72" y="70" width="343" height="32" rx="16" fill="#22D3EE" fill-opacity=".08" stroke="#22D3EE" stroke-opacity=".35"/>
+  <circle class="pulse" cx="91" cy="86" r="4.5" fill="#34D399"/>
+  <circle cx="91" cy="86" r="4.5" fill="#34D399"/>
+  <text x="106" y="91" class="sans" font-size="14" font-weight="500" fill="#A5F3FC">Open to SWE &amp; Cloud internships · 2026</text>
+</g>
+<text class="sans a" style="animation-delay:.2s" x="72" y="160" font-size="22" font-weight="500" fill="#94A3B8">Hi there, I'm</text>
+<text class="sans a" style="animation-delay:.3s" x="69" y="228" font-size="68" font-weight="700" fill="#F8FAFC" letter-spacing="-1.5">Padma Ganesh</text>
+<text class="sans a" style="animation-delay:.45s" x="72" y="276" font-size="27" font-weight="600" fill="url(#accent)">Full Stack Developer · Cloud Engineering</text>
+<text class="sans a" style="animation-delay:.55s" x="72" y="314" font-size="17" fill="#8B949E">B.Tech CSE · B.S. Abdur Rahman Crescent Institute</text>
+<g class="a" style="animation-delay:.7s"><rect x="72.0" y="346" width="92.9" height="30" rx="15.0" fill="#818CF8" fill-opacity=".12" stroke="#818CF8" stroke-opacity=".4"/><text x="118.5" y="365.7" text-anchor="middle" class="sans" font-size="13" font-weight="500" fill="#C7D2FE">Full Stack</text><rect x="174.9" y="346" width="67.5" height="30" rx="15.0" fill="#818CF8" fill-opacity=".12" stroke="#818CF8" stroke-opacity=".4"/><text x="208.6" y="365.7" text-anchor="middle" class="sans" font-size="13" font-weight="500" fill="#C7D2FE">Cloud</text><rect x="252.4" y="346" width="128.5" height="30" rx="15.0" fill="#818CF8" fill-opacity=".12" stroke="#818CF8" stroke-opacity=".4"/><text x="316.6" y="365.7" text-anchor="middle" class="sans" font-size="13" font-weight="500" fill="#C7D2FE">System Design</text><rect x="390.8" y="346" width="80.4" height="30" rx="15.0" fill="#818CF8" fill-opacity=".12" stroke="#818CF8" stroke-opacity=".4"/><text x="431.0" y="365.7" text-anchor="middle" class="sans" font-size="13" font-weight="500" fill="#C7D2FE">AI Apps</text></g>
+
+<g class="win">
+  <rect x="710" y="88" width="410" height="286" rx="14" fill="#000" opacity=".55" filter="url(#shadow)"/>
+  <rect x="700" y="62" width="430" height="296" rx="14" fill="#0E1322"/>
+  <circle cx="722" cy="83" r="6" fill="#FF5F57"/>
+  <circle cx="742" cy="83" r="6" fill="#FEBC2E"/>
+  <circle cx="762" cy="83" r="6" fill="#28C840"/>
+  <text x="915.0" y="88" text-anchor="middle" class="mono" font-size="13" fill="#64748B">padma.ts</text>
+  <path d="M700 104H1130" stroke="#1E293B"/>
+  <g clip-path="url(#winclip)">
+    <text x="740" y="136" text-anchor="end" class="mono" font-size="13" fill="#475569">1</text><text x="758" y="136" class="mono" font-size="15" xml:space="preserve"><tspan fill="#C084FC">const </tspan><tspan fill="#E2E8F0">padma</tspan><tspan fill="#94A3B8"> = {</tspan></text><text x="740" y="162" text-anchor="end" class="mono" font-size="13" fill="#475569">2</text><text x="758" y="162" class="mono" font-size="15" xml:space="preserve"><tspan fill="#7DD3FC">  role</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#86EFAC">"Full Stack Developer"</tspan><tspan fill="#94A3B8">,</tspan></text><text x="740" y="188" text-anchor="end" class="mono" font-size="13" fill="#475569">3</text><text x="758" y="188" class="mono" font-size="15" xml:space="preserve"><tspan fill="#7DD3FC">  stack</tspan><tspan fill="#94A3B8">: [</tspan><tspan fill="#86EFAC">"React"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#86EFAC">"Node"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#86EFAC">"MongoDB"</tspan><tspan fill="#94A3B8">],</tspan></text><text x="740" y="214" text-anchor="end" class="mono" font-size="13" fill="#475569">4</text><text x="758" y="214" class="mono" font-size="15" xml:space="preserve"><tspan fill="#7DD3FC">  cloud</tspan><tspan fill="#94A3B8">: [</tspan><tspan fill="#86EFAC">"AWS"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#86EFAC">"Docker"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#86EFAC">"Vercel"</tspan><tspan fill="#94A3B8">],</tspan></text><text x="740" y="240" text-anchor="end" class="mono" font-size="13" fill="#475569">5</text><text x="758" y="240" class="mono" font-size="15" xml:space="preserve"><tspan fill="#7DD3FC">  learning</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#86EFAC">"System Design"</tspan><tspan fill="#94A3B8">,</tspan></text><text x="740" y="266" text-anchor="end" class="mono" font-size="13" fill="#475569">6</text><text x="758" y="266" class="mono" font-size="15" xml:space="preserve"><tspan fill="#7DD3FC">  cgpa</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#FDBA74">8.76</tspan><tspan fill="#94A3B8">,</tspan></text><text x="740" y="292" text-anchor="end" class="mono" font-size="13" fill="#475569">7</text><text x="758" y="292" class="mono" font-size="15" xml:space="preserve"><tspan fill="#94A3B8">};</tspan></text><text x="740" y="318" text-anchor="end" class="mono" font-size="13" fill="#475569">8</text><text x="758" y="318" class="mono" font-size="15" xml:space="preserve"><tspan fill="#E2E8F0">padma</tspan><tspan fill="#94A3B8">.</tspan><tspan fill="#FDE68A">ship</tspan><tspan fill="#94A3B8">();</tspan><tspan fill="#64748B">  // build &amp; deploy</tspan></text>
+    <rect x="756" y="118" width="159" height="24" fill="#0E1322" style="animation:wipe0 0.36s steps(15) 1.00s both"/><style>@keyframes wipe0{to{transform:translateX(159px)}}</style><rect x="756" y="144" width="303" height="24" fill="#0E1322" style="animation:wipe1 0.74s steps(31) 1.48s both"/><style>@keyframes wipe1{to{transform:translateX(303px)}}</style><rect x="756" y="170" width="366" height="24" fill="#0E1322" style="animation:wipe2 0.91s steps(38) 2.34s both"/><style>@keyframes wipe2{to{transform:translateX(366px)}}</style><rect x="756" y="196" width="357" height="24" fill="#0E1322" style="animation:wipe3 0.89s steps(37) 3.38s both"/><style>@keyframes wipe3{to{transform:translateX(357px)}}</style><rect x="756" y="222" width="276" height="24" fill="#0E1322" style="animation:wipe4 0.67s steps(28) 4.38s both"/><style>@keyframes wipe4{to{transform:translateX(276px)}}</style><rect x="756" y="248" width="141" height="24" fill="#0E1322" style="animation:wipe5 0.31s steps(13) 5.18s both"/><style>@keyframes wipe5{to{transform:translateX(141px)}}</style><rect x="756" y="274" width="42" height="24" fill="#0E1322" style="animation:wipe6 0.20s steps(2) 5.61s both"/><style>@keyframes wipe6{to{transform:translateX(42px)}}</style><rect x="756" y="300" width="312" height="24" fill="#0E1322" style="animation:wipe7 0.77s steps(32) 5.93s both"/><style>@keyframes wipe7{to{transform:translateX(312px)}}</style>
+  </g>
+  <rect x="700.75" y="62.75" width="428.5" height="294.5" rx="13.5" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+  <rect class="cursor" x="1049" y="303" width="9" height="19" fill="#C084FC"/>
+</g>
+</svg>
